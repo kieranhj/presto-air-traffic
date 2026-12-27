@@ -7,7 +7,8 @@ a Raspberry Pi running [adsb.im](https://adsb.im), and it will flag aircraft wit
 
 **Status: P1, the radar.** It shows the Pi's aircraft on a radar over a light OpenStreetMap
 background, with trails, labels and zoom. Tapping aircraft and the flags come next. See
-[PLAN.md](PLAN.md) for what's coming and why.
+[PLAN.md](PLAN.md) for what's coming and why, and
+[docs/PI-RECEIVER-REBUILD.md](docs/PI-RECEIVER-REBUILD.md) for setting up the Pi and its feeds.
 
 ## Build
 

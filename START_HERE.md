@@ -32,4 +32,5 @@ Firmware for a Pimoroni Presto (RP2350B, 480x480 touchscreen, Wi-Fi), in plain C
 
 ## See also
 - README.md (build, flash, use), PLAN.md, CLAUDE.md.
+- docs/PI-RECEIVER-REBUILD.md: backing up, rebuilding and reconnecting the Pi receiver, with its feeder settings.
 - D:\misc\mine\fight-or-flight (rules, Worker, receiver plan in docs/RECEIVER-PLAN.md); D:\pico-esp32\third-party\rp2350-bbc-micro (know-how only, GPLv3).
